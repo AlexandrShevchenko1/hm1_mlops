@@ -1,0 +1,34 @@
+{
+  "datasets": {
+    "toy_binary": {
+      "path": "data/datasets/toy_binary.csv",
+      "rows": 10
+    },
+    "sample": {
+      "path": "data/datasets/sample.csv",
+      "rows": 5
+    }
+  },
+  "models": {
+    "e1225e19-9ab1-4e35-849b-fa9d111baa3b": {
+      "model_id": "e1225e19-9ab1-4e35-849b-fa9d111baa3b",
+      "model_type": "logreg",
+      "dataset_name": "toy_binary",
+      "target": "target",
+      "metrics": {
+        "accuracy": 1.0
+      },
+      "path": "data/models/e1225e19-9ab1-4e35-849b-fa9d111baa3b.joblib"
+    },
+    "dea4438c-4cd4-4c8d-a810-e3407e119b3a": {
+      "model_id": "dea4438c-4cd4-4c8d-a810-e3407e119b3a",
+      "model_type": "logreg",
+      "dataset_name": "toy_binary",
+      "target": "target",
+      "metrics": {
+        "accuracy": 1.0
+      },
+      "path": "data/models/dea4438c-4cd4-4c8d-a810-e3407e119b3a.joblib"
+    }
+  }
+}

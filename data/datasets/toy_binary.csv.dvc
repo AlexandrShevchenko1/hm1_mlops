@@ -1,0 +1,6 @@
+outs:
+- md5: 437badee9565ea04943c502110778d38
+  size: 147
+  isexec: true
+  hash: md5
+  path: toy_binary.csv

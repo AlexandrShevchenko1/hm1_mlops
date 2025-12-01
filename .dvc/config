@@ -1,0 +1,8 @@
+[core]
+    remote = s3remote
+['remote "s3remote"']
+    url = s3://mlops-bucket
+    endpointurl = http://minio:9000
+    access_key_id = bWlubWluaw==
+    secret_access_key = bWlubWlua2V5
+    use_ssl = false
